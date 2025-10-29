@@ -25,7 +25,7 @@ RUN apt-get install -y \
 # Security tools
 RUN apt-get install -y \
     openssh-server sudo curl wget git net-tools iproute2 iputils-ping \
-    metasploit-framework sqlmap burpsuite
+    metasploit-framework sqlmap burpsuite nmap
 
 # Clean up apt cache
 RUN apt-get clean && rm -rf /var/lib/apt/lists/*
